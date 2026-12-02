@@ -1,0 +1,82 @@
+[
+  {
+    "instruction": "Name the planet closest to the Sun.",
+    "input": "",
+    "output": "Mercury"
+  },
+  {
+    "instruction": "Add the two numbers.",
+    "input": "6 and 7",
+    "output": "13"
+  },
+  {
+    "instruction": "Give the opposite of the word.",
+    "input": "hot",
+    "output": "cold"
+  },
+  {
+    "instruction": "Name the primary color of a clear daytime sky.",
+    "input": "",
+    "output": "blue"
+  },
+  {
+    "instruction": "How many days are in a week?",
+    "input": "",
+    "output": "7"
+  },
+  {
+    "instruction": "Convert the sentence to lowercase.",
+    "input": "HELLO THERE",
+    "output": "hello there"
+  },
+  {
+    "instruction": "Name the largest ocean on Earth.",
+    "input": "",
+    "output": "Pacific"
+  },
+  {
+    "instruction": "Continue the counting sequence.",
+    "input": "2, 4, 6",
+    "output": "8"
+  },
+  {
+    "instruction": "What is the capital of France?",
+    "input": "",
+    "output": "Paris"
+  },
+  {
+    "instruction": "Spell the word for a baby cat.",
+    "input": "",
+    "output": "kitten"
+  },
+  {
+    "instruction": "Is 9 greater than 4? Answer yes or no.",
+    "input": "",
+    "output": "yes"
+  },
+  {
+    "instruction": "Name the season that comes after summer.",
+    "input": "",
+    "output": "autumn"
+  },
+  {
+    "instruction": "Rewrite the phrase in the past tense.",
+    "input": "they walk home",
+    "output": "they walked home"
+  },
+  {
+    "instruction": "How many sides does a triangle have?",
+    "input": "",
+    "output": "3"
+  },
+  {
+    "instruction": "Give a one-word name for frozen water.",
+    "input": "",
+    "output": "ice"
+  },
+  {
+    "instruction": "What comes next in the alphabet after C?",
+    "input": "",
+    "output": "D"
+  }
+]
